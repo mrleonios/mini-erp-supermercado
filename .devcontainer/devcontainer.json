@@ -1,0 +1,6 @@
+{
+  "name": "Mini ERP Dev",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:18",
+  "postCreateCommand": "npm install -g nodemon",
+  "forwardPorts": [3000, 3001]
+}
